@@ -304,6 +304,55 @@
     font-weight: 500;
   }
 
+  /* grouped focus cards */
+  .focus-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .focus-card{
+    background: rgba(255,255,255,0.45);
+    border: 1.5px solid var(--sage-deep);
+    border-radius: 16px;
+    padding: 26px 26px 28px;
+  }
+
+  .focus-card h3{
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.3rem;
+    color: var(--plum);
+    margin: 0 0 4px;
+  }
+
+  .focus-card .who{
+    font-size: 13.5px;
+    color: var(--plum);
+    opacity: 0.7;
+    margin: 0 0 16px;
+  }
+
+  .focus-card .tags{
+    justify-content: flex-start;
+    max-width: none;
+    margin: 0;
+    gap: 8px;
+  }
+
+  .focus-card .tag{
+    padding: 7px 14px;
+    font-size: 13.5px;
+    background: rgba(255,255,255,0.6);
+  }
+
+  .focus-card.wide{ grid-column: 1 / -1; }
+
+  @media (max-width: 680px){
+    .focus-grid{ grid-template-columns: 1fr; }
+    .focus-card{ padding: 22px 20px 24px; }
+  }
+
   /* ---------- contact / footer ---------- */
   .contact{
     background: var(--plum);
@@ -450,13 +499,13 @@
         Get in touch
       </a>
       <div class="contact-number-row">
-        <span class="number">091803 00979</span>
-        <a class="icon-link" href="sms:+919180300979" aria-label="Send SMS">
+        <span class="number">074834 76284</span>
+        <a class="icon-link" href="sms:+917483476284" aria-label="Send SMS">
           <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8l-4 4V6a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
           </svg>
         </a>
-        <a class="icon-link" href="https://wa.me/919180300979" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
+        <a class="icon-link" href="https://wa.me/917483476284" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
           <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.41-1.35a9.9 9.9 0 0 0 4.63 1.15h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.73 14.14c-.24.68-1.19 1.25-1.95 1.41-.52.11-1.19.2-3.46-.74-2.9-1.2-4.77-4.15-4.92-4.35-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.19.5.3.07.11.07.61-.17 1.29z"/>
           </svg>
@@ -498,11 +547,19 @@
       <div class="credential-list">
         <div class="credential-item">
           <span class="credential-dot" aria-hidden="true"></span>
-          <p><strong>Masters in Psychology</strong> (Results Awaited)</p>
+          <p><strong>Masters in Psychology</strong></p>
+        </div>
+        <div class="credential-item">
+          <span class="credential-dot" aria-hidden="true"></span>
+          <p><strong>Certificate in Life Skills Training (Interpersonal Communication &amp; Listening Skills)</strong> Parivarthan Counselling, Training and Research Centre, Bangalore</p>
         </div>
         <div class="credential-item">
           <span class="credential-dot" aria-hidden="true"></span>
           <p><strong>Certificate in Basic Counselling Skills</strong> Parivarthan Counselling, Training and Research Centre, Bangalore</p>
+        </div>
+        <div class="credential-item">
+          <span class="credential-dot" aria-hidden="true"></span>
+          <p><strong>Certificate in Basic Skills in Child and Adolescent Counselling (CAC)</strong> Parivarthan Counselling, Training and Research Centre, Bangalore</p>
         </div>
       </div>
     </div>
@@ -511,15 +568,61 @@
   <section class="focus">
     <div class="wrap">
       <h2>Areas of focus</h2>
-      <p class="lede">I support clients across a broad range of concerns, including:</p>
-      <div class="tags">
-        <span class="tag">Anxiety &amp; Stress</span>
-        <span class="tag">Life Transitions &amp; Career Change</span>
-        <span class="tag">Self-Esteem &amp; Personal Growth</span>
-        <span class="tag">Relationship &amp; Identity Work</span>
-        <span class="tag">Emotional Regulation</span>
-        <span class="tag">Decision-Making &amp; Clarity</span>
-        <span class="tag">Communication &amp; Boundaries</span>
+      <p class="lede">I work with children, adolescents, and adults. Here are some of the concerns I support, grouped by who I work with.</p>
+
+      <div class="focus-grid">
+        <div class="focus-card">
+          <h3>Children</h3>
+          <p class="who">Gentle, age-appropriate support for younger clients</p>
+          <div class="tags">
+            <span class="tag">School Adjustment &amp; Separation Worries</span>
+            <span class="tag">Anxiety, Fears &amp; Worries</span>
+            <span class="tag">Anger &amp; Emotional Outbursts</span>
+            <span class="tag">Making Friends &amp; Peer Relationships</span>
+            <span class="tag">Grief &amp; Loss</span>
+            <span class="tag">Adjusting to Change &amp; New Schools</span>
+            <span class="tag">Screen Time &amp; Gaming Concerns</span>
+          </div>
+        </div>
+
+        <div class="focus-card">
+          <h3>Adolescents</h3>
+          <p class="who">A steady space for the teenage years</p>
+          <div class="tags">
+            <span class="tag">School Stress &amp; Academic Pressure</span>
+            <span class="tag">Peer Relationships &amp; Bullying</span>
+            <span class="tag">Social Anxiety &amp; Shyness</span>
+            <span class="tag">Self-Esteem &amp; Body Image</span>
+            <span class="tag">Identity &amp; Growing Up</span>
+            <span class="tag">Mood Swings &amp; Anger</span>
+            <span class="tag">Screen Time &amp; Gaming Concerns</span>
+            <span class="tag">Grief &amp; Loss</span>
+            <span class="tag">Adjusting to Change</span>
+          </div>
+        </div>
+
+        <div class="focus-card">
+          <h3>Adults</h3>
+          <p class="who">Practical support for the pressures of everyday life</p>
+          <div class="tags">
+            <span class="tag">Anxiety &amp; Stress</span>
+            <span class="tag">Life Transitions &amp; Career Change</span>
+            <span class="tag">Self-Esteem &amp; Personal Growth</span>
+            <span class="tag">Relationship &amp; Identity Work</span>
+            <span class="tag">Emotional Regulation</span>
+            <span class="tag">Decision-Making &amp; Clarity</span>
+            <span class="tag">Communication &amp; Boundaries</span>
+          </div>
+        </div>
+
+        <div class="focus-card">
+          <h3>Parents</h3>
+          <p class="who">Parents are welcome to reach out on behalf of their child</p>
+          <div class="tags">
+            <span class="tag">Parent Guidance</span>
+            <span class="tag">Supporting Your Child Through a Difficult Time</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -530,13 +633,13 @@
       <p>Feel free to reach out for a brief consultation to see if my approach is the right fit for you.</p>
       <a class="btn" href="mailto:priyadarshini.counselling@gmail.com">priyadarshini.counselling@gmail.com</a>
       <div class="contact-number-row">
-        <span class="number">091803 00979</span>
-        <a class="icon-link" href="sms:+919180300979" aria-label="Send SMS">
+        <span class="number">074834 76284</span>
+        <a class="icon-link" href="sms:+917483476284" aria-label="Send SMS">
           <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8l-4 4V6a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
           </svg>
         </a>
-        <a class="icon-link" href="https://wa.me/919180300979" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
+        <a class="icon-link" href="https://wa.me/917483476284" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
           <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.41-1.35a9.9 9.9 0 0 0 4.63 1.15h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.73 14.14c-.24.68-1.19 1.25-1.95 1.41-.52.11-1.19.2-3.46-.74-2.9-1.2-4.77-4.15-4.92-4.35-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.19.5.3.07.11.07.61-.17 1.29z"/>
           </svg>
@@ -556,6 +659,7 @@
 
       <div class="fineprint">
         <p><strong>If you are in crisis or experiencing a mental health emergency,</strong> please reach out to one of the helplines below:</p>
+        <p>Parivarthan Counselling Helpline Services — 7676602602 (1 pm–10 pm, Mon–Fri)</p>
         <p>iCall (Tata Institute of Social Sciences) — 02225521111 (8 am–10 pm, Mon–Sat)</p>
         <p>Sneha Helpline — 04424640050 (10 am–4 pm, all days)</p>
         <p>Tele-MANAS (NIMHANS) — 14416 / 1800-891-4416 (24×7, all days)</p>
